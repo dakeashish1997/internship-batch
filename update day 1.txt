@@ -1,0 +1,40 @@
+Daily batch timing
+19:00 to 20:00
+
+Weekly off on Sunday and public holidays
+Daily meeting links will be available in calendar
+Theory/practical exams on every 15-20 days
+
+Training and Internship details
+
+Php framework Laravel
+single framework for Websites, software and app development in all types of devices - windows, Linux, mac, android, ios
+
+GitHub
+Apache server
+MySQL database
+Php
+
+
+
+Edusign project		-	Samruddhi, Sonali
+Eduverse project	-	Sneha
+
+HealHub project		-	Kaustubh
+Drowsiness detection	-	Divya
+
+
+
+
+git
+xampp
+composer
+phpstorm
+
+
+
+
+
+
+
+

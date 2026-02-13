@@ -1,0 +1,54 @@
+create GitHub account and new repository
+
+git configuration after first time install of git software
+run these commands in git bash or terminal
+
+git config --global user.name "Ashish Dake"
+git config --global user.email "dakeashish1997@gmail.com"
+
+----------------------------------------------
+
+create empty project
+git init
+
+create project files
+
+add project files to git
+git add .
+
+save/commit project files to git
+git commit -m "[your message for file save]"
+
+create empty project repository on GitHub and copy repository url ending with .git
+git remote add origin [your project url ending with .git]
+
+set branch to upload project files
+git branch -M main
+
+upload project files to GitHub 
+git push -u origin main
+
+after GitHub page refresh you can see project files on GitHub website
+
+----------------------------------------------
+
+update project files
+
+add project files to git
+git add .
+
+save/commit project files to git
+git commit -m "[your message for file save]"
+
+upload project files to GitHub 
+git push -u origin main
+
+----------------------------------------------
+
+copy any project from GitHub 
+git clone [project url ending with .git]
+
+----------------------------------------------
+
+update remote code to local system
+git pull

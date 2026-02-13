@@ -1,0 +1,16 @@
+Download and Install Xampp
+After installing xampp, start apache and MySQL service to verify its running correctly.
+
+update php version to 8.4
+download php 8.4 package from this link https://windows.php.net/downloads/releases/php-8.4.16-Win32-vs17-x64.zip
+
+Rename existing C://xampp/php to C://xampp/php_8.2
+
+unzip downloaded file and copy all unzipped files and folders to C://xampp/php folder.
+
+rename file php.ini-development to php.ini and open this file
+
+search for {; extension_dir = "ext"} and remove semicolon from (uncomment)
+
+search for extensions same file and uncomment them (bz2, curl, fileinfo, gd, gettext, gmp, intl, mbstring, exif, mysqli, openssl, pdo_mysql, pdo_pgsql, pdo_sqlite, pgsql, shmop, SQLite3, zip)
+
